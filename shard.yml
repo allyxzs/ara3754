@@ -1,0 +1,10 @@
+name: ara3754
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Schedules & Routines Routine Coach — plans a gentle time routine for weekly routines: sessions, milestones, review time and a 4-week goal (ARA 3754, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3754:
+    main: src/main.cr
